@@ -38,3 +38,6 @@ openpyxl
 
 # Traitement des dates
 python-dateutil
+
+# url connexion base de donnee 
+dj-database-url
