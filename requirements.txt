@@ -1,0 +1,40 @@
+# Framework principal
+Django>=5.2,<6.0
+
+# Gestion de la base de données PostgreSQL
+psycopg[binary]
+
+# Variables d'environnement
+python-dotenv
+
+# Gestion des URL de base de données
+dj-database-url
+
+# Génération de PDF
+reportlab
+
+# Génération et manipulation de QR Codes
+qrcode[pil]
+Pillow
+
+# Génération de codes-barres
+python-barcode
+
+# Formulaires et interface
+django-crispy-forms
+crispy-bootstrap5
+
+# Gestion des fichiers statiques
+whitenoise
+
+# Serveur de production
+gunicorn
+
+# Sécurité
+django-cors-headers
+
+# Export Excel 
+openpyxl
+
+# Traitement des dates
+python-dateutil
